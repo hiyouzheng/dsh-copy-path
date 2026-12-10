@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Copy File Path",
+    "description": "Adds a copy-path button to delivered-file cards and the changed-file review tab, putting the absolute path on the clipboard."
+  }
+}

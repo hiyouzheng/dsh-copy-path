@@ -1,0 +1,5 @@
+# dsh-copy-path —— bundle patch
+# 插入一行插件；渲染全在 client.js（浏览器侧）。
+- insert:
+    - id: copy-path
+      name: dsh-copy-path

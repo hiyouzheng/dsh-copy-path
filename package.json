@@ -1,0 +1,57 @@
+{
+  "name": "dsh-copy-path",
+  "version": "0.1.0",
+  "description": "DSH Web 插件：在文件预览头部、交付文件卡片和改动对比页上加一个「复制路径」按钮，点一下就能把绝对路径放进剪贴板。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "copy",
+    "path",
+    "clipboard",
+    "deliverables"
+  ],
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "icon": "./icon.svg",
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-deliverables"
+      ]
+    }
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0",
+    "dsh": ">=0.2.1-rc.2"
+  },
+  "scripts": {
+    "check": "node --check index.js && node --check client.js",
+    "smoke": "node scripts/smoke-client.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": "ghostzhou",
+  "license": "MIT"
+}
